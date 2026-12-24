@@ -5,11 +5,17 @@
 > Скорее всего, вы нашли его, перейдя по ссылке в моем [резюме](https://volgograd.hh.ru/resume/b9758e61ff101768eb0039ed1f437061786156) или сопроводительном письме.
 >
 > ### Мои другие проекты:
+>
+> Python:
+> 
+> [Customers & Sales Analytics in eCommerce](https://github.com/Didiplant/Customers-Sales-Analytics-in-eCommerce) 🆕
 > 
 > MySQL:
+> 
 > [Product Assortment & Sales Queries with MySQL](https://github.com/Didiplant/Product-Assortment-Sales-Queries-with-MySQL)
 > 
 > MS Excel:
+> 
 > [Product Assortment & Sales Analysis with MS Excel](https://github.com/Didiplant/Product-Assortment-Sales-Analysis-with-MS-Excel)
 
 
